@@ -1,0 +1,1104 @@
+{
+  "users": [
+    {
+      "id": 1775696381048,
+      "name": "Yadira",
+      "email": "yadi@ejemplo.com",
+      "password": "$2b$10$YmB2cSfBddzAeO7NHocE7.3vCWct5I2qxmxk6SYFoIkdCFfrlXVyi",
+      "role": "Jefe",
+      "avatar": "http://localhost:3000/uploads/1776443478973-f65e2a15b6dbfe51f0cd0846638c27d1.jpg",
+      "banner": "http://localhost:3000/uploads/1778166057384-At an impasse_.jfif",
+      "location": "Aguascalientes",
+      "address": "Bona Gens",
+      "birthdate": "2004-12-25",
+      "gender": "Femenino",
+      "phoneNumber": "4751310141"
+    },
+    {
+      "id": 1775696403967,
+      "name": "Luis David",
+      "email": "luis@ejemplo.com",
+      "password": "$2b$10$yphzjyGjjXbX0s2Og6G3o.H19MNkRHWhrrUXo7bF553dnsFXnfQum",
+      "role": "Administrador",
+      "location": "Aguascalientes",
+      "address": "Bona Gens",
+      "birthdate": "2000-07-29",
+      "gender": "Masculino",
+      "phoneNumber": "4751310141",
+      "avatar": "http://localhost:3000/uploads/1778014404831-Yasy â¦ VGEN COMMISSION OPEN (@heyyasyfox) on X.jfif"
+    },
+    {
+      "id": 1775947889478,
+      "name": "Javier",
+      "email": "javier@ejemplo.com",
+      "password": "$2b$10$2HQY4tYaGlMHAVG7aZTskuwKqVzsZWHdeDI5o/5Pg2zqZXyTc7F96",
+      "role": "Adoptante",
+      "salary": 10000,
+      "schedule": "09:00 AM - 05:00 PM",
+      "active": true
+    },
+    {
+      "id": 1775947937253,
+      "name": "miguel",
+      "email": "miguel@ejemplo.com",
+      "password": "$2b$10$gxDTfTPIXY7vvX3g0jVoBOyfwC72pX20hU2kYAWD94n395r7xMusy",
+      "role": "Adoptante"
+    },
+    {
+      "id": 1777688517617,
+      "name": "Josue ",
+      "email": "josue@ejemplo.com",
+      "password": "$2b$10$t7VLdbLfLN9pLt1AX/cEdOQXo5sMjJ0MgO2FyS0i/PgD8XWONLjXi",
+      "role": "Administrador"
+    },
+    {
+      "id": 1778162693925,
+      "name": "Juan Pablo Sopa",
+      "email": "juansopa@ejemplo.com",
+      "password": "$2b$10$EeZW7EJw1e7A7RdmgKNE5.AUT6UMZ9IT2CgigyrmPlJJYFq/BVY4i",
+      "role": "Adoptante"
+    }
+  ],
+  "visits": [
+    {
+      "id": 1775697125358,
+      "userId": 1775696491037,
+      "userName": "Javier",
+      "petId": 1,
+      "petName": "Frida",
+      "petSpecies": "Perro",
+      "day": 10,
+      "time": "23:12",
+      "status": "Completada"
+    },
+    {
+      "id": 1776176045632,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "petId": 1,
+      "petName": "Frida",
+      "petSpecies": "Perro",
+      "day": 17,
+      "time": "08:18",
+      "status": "Completada"
+    },
+    {
+      "id": 1777690249338,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "petId": 1776447426629,
+      "petName": "Walter",
+      "petSpecies": "Perro",
+      "day": 23,
+      "time": "20:53",
+      "status": "Completada"
+    },
+    {
+      "id": 1777690263066,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "petId": 1776450599167,
+      "petName": "Miguel",
+      "petSpecies": "Gato",
+      "day": 25,
+      "time": "20:53",
+      "status": "Completada"
+    },
+    {
+      "id": 1777690275248,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "petId": 1777688997186,
+      "petName": "Tobias",
+      "petSpecies": "Perro",
+      "day": 29,
+      "time": "20:55",
+      "status": "Completada"
+    },
+    {
+      "id": 1777690996775,
+      "userId": 1775947937253,
+      "userName": "miguel",
+      "petId": 4,
+      "petName": "Pancho",
+      "petSpecies": "Perro",
+      "day": 23,
+      "time": "13:03",
+      "status": "Completada"
+    },
+    {
+      "id": 1777691010012,
+      "userId": 1775947937253,
+      "userName": "miguel",
+      "petId": 1777688997186,
+      "petName": "Tobias",
+      "petSpecies": "Perro",
+      "day": 10,
+      "time": "21:08",
+      "status": "Completada"
+    },
+    {
+      "id": 1777691023097,
+      "userId": 1775947937253,
+      "userName": "miguel",
+      "petId": 1776450599167,
+      "petName": "Miguel",
+      "petSpecies": "Gato",
+      "day": 17,
+      "time": "21:07",
+      "status": "Completada"
+    },
+    {
+      "id": 1777692014571,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "petId": 1777689009243,
+      "petName": "Sacarias",
+      "petSpecies": "Perro",
+      "day": 24,
+      "time": "21:24",
+      "status": "Completada"
+    },
+    {
+      "id": 1778013042222,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "petId": 1776447426629,
+      "petName": "Walter",
+      "petSpecies": "Perro",
+      "day": "16 de Mayo de 2026",
+      "time": "17:30",
+      "status": "Completada"
+    },
+    {
+      "id": 1778014985776,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "petId": 4,
+      "petName": "Pancho",
+      "petSpecies": "Perro",
+      "day": "17 de Mayo de 2026",
+      "time": "19:03",
+      "status": "Completada"
+    },
+    {
+      "id": 1778206247819,
+      "userId": 1775947937253,
+      "userName": "miguel",
+      "petId": 1776447426629,
+      "petName": "Walter",
+      "petSpecies": "Perro",
+      "day": "16 de Mayo de 2026",
+      "time": "10:10",
+      "status": "Completada"
+    },
+    {
+      "id": 1778206281342,
+      "userId": 1778162693925,
+      "userName": "Juan Pablo Sopa",
+      "petId": 1776447426629,
+      "petName": "Walter",
+      "petSpecies": "Perro",
+      "day": "22 de Mayo de 2026",
+      "time": "23:11",
+      "status": "Completada"
+    },
+    {
+      "id": 1778206340765,
+      "userId": 1778162693925,
+      "userName": "Juan Pablo Sopa",
+      "petId": 1776447426629,
+      "petName": "Walter",
+      "petSpecies": "Perro",
+      "day": "16 de Mayo de 2026",
+      "time": "13:12",
+      "status": "Completada"
+    },
+    {
+      "id": 1778207452305,
+      "userId": 1778162693925,
+      "userName": "Juan Pablo Sopa",
+      "petId": 1776447426629,
+      "petName": "Walter",
+      "petSpecies": "Perro",
+      "day": "15 de Mayo de 2026",
+      "time": "09:30",
+      "status": "Completada"
+    },
+    {
+      "id": 1778207472027,
+      "userId": 1778162693925,
+      "userName": "Juan Pablo Sopa",
+      "petId": 1776447719755,
+      "petName": "Juan Gabriel ",
+      "petSpecies": "Perro",
+      "day": "15 de Mayo de 2026",
+      "time": "15:30",
+      "status": "Cancelada"
+    },
+    {
+      "id": 1778365403197,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "petId": 1777688997186,
+      "petName": "Tobias",
+      "petSpecies": "Perro",
+      "day": "6 de Junio de 2026",
+      "time": "13:30",
+      "status": "Cancelada"
+    },
+    {
+      "id": 1778368603038,
+      "userId": 1778162693925,
+      "userName": "Juan Pablo Sopa",
+      "petId": 1777688997186,
+      "petName": "Tobias",
+      "petSpecies": "Perro",
+      "day": "6 de Junio de 2026",
+      "time": "13:30",
+      "status": "Completada"
+    },
+    {
+      "id": 1778373297794,
+      "userId": 1778162693925,
+      "userName": "Juan Pablo Sopa",
+      "petId": 1776447426629,
+      "petName": "Walter",
+      "petSpecies": "Perro",
+      "day": "22 de Mayo de 2026",
+      "time": "22:34",
+      "status": "Cancelada"
+    },
+    {
+      "id": 1778373311574,
+      "userId": 1778162693925,
+      "userName": "Juan Pablo Sopa",
+      "petId": 1776447964841,
+      "petName": "Señor Peabody",
+      "petSpecies": "Perro",
+      "day": "22 de Mayo de 2026",
+      "time": "21:35",
+      "status": "Cancelada"
+    }
+  ],
+  "pets": [
+    {
+      "id": 1,
+      "name": "Frida",
+      "species": "Perro",
+      "age": "4 años",
+      "gender": "H",
+      "rating": "1.2",
+      "description": "Le gusta caminar en dos patas cuando no te ve y a veces parece que habla.",
+      "medicalHistory": {
+        "basics": [],
+        "illnesses": [],
+        "care": []
+      },
+      "behavior": {
+        "description": "",
+        "likes": []
+      },
+      "tags": [
+        {
+          "text": "Da miedo",
+          "color": "purple"
+        },
+        {
+          "text": "Come mucho",
+          "color": "purple"
+        },
+        {
+          "text": "Disponible",
+          "color": "green"
+        },
+        {
+          "text": "Viejito",
+          "color": "orange"
+        },
+        {
+          "text": "Amistoso",
+          "color": "green"
+        }
+      ],
+      "adopted": false,
+      "image": "http://localhost:3000/uploads/1775944077339-descarga.jfif"
+    },
+    {
+      "id": 4,
+      "name": "Pancho",
+      "species": "Perro",
+      "age": "3 meses",
+      "gender": "M",
+      "rating": "3.0",
+      "description": "Cachorro de tamaño mediano, color negro con café, edad de 3 meses, es mestizo.",
+      "medicalHistory": {
+        "basics": [
+          "Primeras dos vacunas",
+          "Desparasitado"
+        ],
+        "illnesses": [
+          "Infección en el estomago"
+        ],
+        "care": [
+          "Pollo sin grasas"
+        ]
+      },
+      "behavior": {
+        "description": "Rebelde ",
+        "color": "red",
+        "likes": [
+          "Comer pollito",
+          "Que lo carguen"
+        ]
+      },
+      "tags": [
+        {
+          "text": "Cachorro",
+          "color": "blue"
+        },
+        {
+          "text": "Rebelde",
+          "color": "red"
+        },
+        {
+          "text": "Disponible",
+          "color": "green"
+        }
+      ],
+      "adopted": true,
+      "image": "http://localhost:3000/uploads/1775944407576-descarga (1).jfif"
+    },
+    {
+      "id": 1776447426629,
+      "name": "Walter",
+      "species": "Perro",
+      "age": "3 años",
+      "gender": "M",
+      "rating": "5.0",
+      "description": "Perro de edad de 3 años, muy emo, le gusta la música Triste (como yo), escucho un día MCR y así se quedo",
+      "medicalHistory": {
+        "basics": [
+          "Desparacitado",
+          "Le gusta el pollo",
+          "Dosis de tristeza diaria",
+          "Vacunas al corriente"
+        ],
+        "illnesses": [
+          "Depresión (en tratamiento)"
+        ],
+        "care": [
+          "Le tienes que hablar bonito si no, se pone más triste"
+        ]
+      },
+      "behavior": {
+        "description": "Perro muy emo, se esconde en la oscuridad, dice que la vida no tiene sentido, fanático del romanticismo emo",
+        "likes": [
+          "JOJI",
+          "MCR",
+          "the marias",
+          "PXNDX",
+          "BTS"
+        ]
+      },
+      "tags": [
+        {
+          "text": "Adulto",
+          "color": "purple"
+        },
+        {
+          "text": "Triste",
+          "color": "blue"
+        },
+        {
+          "text": "Disponible",
+          "color": "green"
+        },
+        {
+          "text": "Amistoso",
+          "color": "green"
+        }
+      ],
+      "adopted": false,
+      "image": "http://localhost:3000/uploads/1776447426622-descarga.jfif"
+    },
+    {
+      "id": 1776447719755,
+      "name": "Juan Gabriel ",
+      "species": "Perro",
+      "age": "1 año",
+      "gender": "M",
+      "rating": 4.8,
+      "description": "Cachorro estudioso, va en la escuela secundaria Jose Maria Morelos y Pavon, promedio de 9.9",
+      "medicalHistory": {
+        "basics": [
+          "Desparacitado"
+        ],
+        "illnesses": [
+          "-"
+        ],
+        "care": [
+          "-"
+        ]
+      },
+      "behavior": {
+        "description": "Perrito que le gustan las matemáticas, le pones videos del profe Alex y se arrulla ",
+        "likes": [
+          "Matemáticas"
+        ]
+      },
+      "tags": [
+        {
+          "text": "Cachorro",
+          "color": "blue"
+        },
+        {
+          "text": "Amistoso",
+          "color": "green"
+        },
+        {
+          "text": "Juguetón",
+          "color": "blue"
+        },
+        {
+          "text": "Disponible",
+          "color": "green"
+        }
+      ],
+      "adopted": false,
+      "image": "http://localhost:3000/uploads/1776447719748-jajaja.jfif"
+    },
+    {
+      "id": 1776447964841,
+      "name": "Señor Peabody",
+      "species": "Perro",
+      "age": "4 años",
+      "gender": "M",
+      "rating": "5.0",
+      "description": "Perro trabajador, le gusta la historia, para mí que es primo de Juan Gabriel",
+      "medicalHistory": {
+        "basics": [
+          "Desparacitado"
+        ],
+        "illnesses": [
+          "Infección del estomago curada"
+        ],
+        "care": [
+          "Dieta estricta, comidas naturales ricas en carbohidratos"
+        ]
+      },
+      "behavior": {
+        "description": "Perrito respetuoso",
+        "likes": [
+          "Trabajar"
+        ]
+      },
+      "tags": [
+        {
+          "text": "Adulto",
+          "color": "purple"
+        },
+        {
+          "text": "Disponible",
+          "color": "green"
+        },
+        {
+          "text": "Tranquilo",
+          "color": "purple"
+        },
+        {
+          "text": "Amistoso",
+          "color": "green"
+        }
+      ],
+      "adopted": false,
+      "image": "http://localhost:3000/uploads/1776447964834-descarga (1).jfif"
+    },
+    {
+      "id": 1776450599167,
+      "name": "Miguel",
+      "species": "Gato",
+      "age": "2 años",
+      "gender": "M",
+      "rating": "5.0",
+      "description": "",
+      "medicalHistory": {
+        "basics": [],
+        "illnesses": [],
+        "care": []
+      },
+      "behavior": {
+        "description": "",
+        "likes": []
+      },
+      "tags": [
+        {
+          "text": "Adulto",
+          "color": "purple"
+        },
+        {
+          "text": "Amistoso",
+          "color": "green"
+        },
+        {
+          "text": "Juguetón",
+          "color": "blue"
+        },
+        {
+          "text": "Disponible",
+          "color": "green"
+        }
+      ],
+      "adopted": false,
+      "image": "http://localhost:3000/uploads/1776450599157-gato.jfif"
+    },
+    {
+      "id": 1777688997186,
+      "name": "Tobias",
+      "species": "Perro",
+      "age": "12",
+      "gender": "M",
+      "rating": "5.0",
+      "description": "Perro de edad avanzada, en búsqueda de un hogar para poder descansar como se debe, es un perro muy amoroso y agradecido",
+      "medicalHistory": {
+        "basics": [
+          "Control total"
+        ],
+        "illnesses": [
+          "Moquillo (curado)"
+        ],
+        "care": [
+          "Ayuda para subir a zonas altas, ya no puede moverse como antes"
+        ]
+      },
+      "behavior": {
+        "description": "Amoroso, le gusta estar con la gente para sentir calma y le gusta dormir siestas bajo el sol. ",
+        "likes": [
+          "Dormir al sol"
+        ]
+      },
+      "tags": [
+        {
+          "text": "Viejito",
+          "color": "orange"
+        },
+        {
+          "text": "Tranquilo",
+          "color": "purple"
+        },
+        {
+          "text": "Disponible",
+          "color": "green"
+        },
+        {
+          "text": "Protector",
+          "color": "orange"
+        }
+      ],
+      "adopted": false,
+      "image": "http://localhost:3000/uploads/1778353449483-Koko.jfif"
+    },
+    {
+      "id": 1778352228392,
+      "name": "Pelusa",
+      "species": "Gato",
+      "age": "1 año",
+      "gender": "H",
+      "rating": 4,
+      "description": "Gato mestizo, bastante cariñoso con la gente y muy fácil de manejar. ",
+      "medicalHistory": {
+        "basics": [
+          "Desparasitado.",
+          "Vacunas al corriente."
+        ],
+        "illnesses": [
+          "No ha presentado enfermedades."
+        ],
+        "care": [
+          "Uso de bloqueador en su nariz porqué se le descarapela."
+        ]
+      },
+      "behavior": {
+        "description": "Gato bastante juguetón, pero sigue siendo tranquilo, le gusta estar pegada a las personas. ",
+        "likes": [
+          "Ver por la ventana",
+          "Dormir en los lugares que tengan sol",
+          "Esconderse en lugares cálidos"
+        ]
+      },
+      "tags": [
+        {
+          "text": "Adulto",
+          "color": "purple"
+        },
+        {
+          "text": "Amistoso",
+          "color": "green"
+        },
+        {
+          "text": "Juguetón",
+          "color": "blue"
+        },
+        {
+          "text": "Tranquilo",
+          "color": "purple"
+        },
+        {
+          "text": "Disponible",
+          "color": "green"
+        }
+      ],
+      "adopted": false,
+      "image": "http://localhost:3000/uploads/1778352228345-descarga.jfif"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Croquetas Premium Pro",
+      "price": 450,
+      "category": "Comida",
+      "description": "Bolsa de 5kg para perros adultos.",
+      "stock": 15,
+      "image": "http://localhost:3000/uploads/1776443044734-CHUNKY CORDERO ARROZ Y SALMON 1_5 KG.jfif"
+    },
+    {
+      "id": 1776440860523,
+      "name": "Croquetas Premium Pro para Gatos",
+      "price": 400,
+      "category": "Comida",
+      "description": "",
+      "stock": 6,
+      "image": "http://localhost:3000/uploads/1776440860482-Ricocat _ FotÃ³grafo de perros y gatos.jfif"
+    },
+    {
+      "id": 1776450252908,
+      "name": "Collar",
+      "price": 150,
+      "category": "Accesorios",
+      "description": "",
+      "stock": 19,
+      "image": "http://localhost:3000/uploads/1776450424018-The Poppy Polka Dot Collar from Coach.jfif"
+    },
+    {
+      "id": 1776450271006,
+      "name": "Correa",
+      "price": 200,
+      "category": "Accesorios",
+      "description": "",
+      "stock": 14,
+      "image": "http://localhost:3000/uploads/1776450460185-With A And Vibrant Colors, The Velvet Offers Gentle Protection In Various Shades, Embodying But Also A Distinct Attitude, Without Battery.jfif"
+    },
+    {
+      "id": 1776450290386,
+      "name": "Comida para gatos en latada",
+      "price": 42,
+      "category": "Comida",
+      "description": "",
+      "stock": 99,
+      "image": "http://localhost:3000/uploads/1776450487710-descarga (3).jfif"
+    },
+    {
+      "id": 1778357975994,
+      "name": "¡Ahí no! Repelente natural",
+      "price": 800,
+      "category": "Otros",
+      "description": "",
+      "stock": 13,
+      "image": "http://localhost:3000/uploads/1778357975958-repelente.PNG"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1776442190042,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "address": "Anguiano 416",
+      "items": [
+        {
+          "id": 1,
+          "name": "Croquetas Premium Pro",
+          "price": 450,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1,
+            "name": "Croquetas Premium Pro",
+            "price": 450,
+            "category": "Comida",
+            "description": "Bolsa de 5kg para perros adultos.",
+            "stock": 9,
+            "image": "http://localhost:3000/uploads/ejemplo-comida.jpg"
+          }
+        },
+        {
+          "id": 1776440860523,
+          "name": "Croquetas Premium Pro para Gatos",
+          "price": 10,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1776440860523,
+            "name": "Croquetas Premium Pro para Gatos",
+            "price": 10,
+            "category": "Comida",
+            "description": "",
+            "stock": 399,
+            "image": "http://localhost:3000/uploads/1776440860482-Ricocat _ FotÃ³grafo de perros y gatos.jfif"
+          }
+        }
+      ],
+      "total": 460,
+      "date": "2026-04-17T16:09:50.042Z",
+      "status": "Enviado"
+    },
+    {
+      "id": 1776443443219,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "address": "Anguiano",
+      "items": [
+        {
+          "id": 1,
+          "name": "Croquetas Premium Pro",
+          "price": 450,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1,
+            "name": "Croquetas Premium Pro",
+            "price": 450,
+            "category": "Comida",
+            "description": "Bolsa de 5kg para perros adultos.",
+            "stock": 8,
+            "image": "http://localhost:3000/uploads/1776443044734-CHUNKY CORDERO ARROZ Y SALMON 1_5 KG.jfif"
+          }
+        }
+      ],
+      "total": 450,
+      "date": "2026-04-17T16:30:43.219Z",
+      "status": "Enviado"
+    },
+    {
+      "id": 1776445948836,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "address": "sdfghj",
+      "items": [
+        {
+          "id": 1,
+          "name": "Croquetas Premium Pro",
+          "price": 450,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1,
+            "name": "Croquetas Premium Pro",
+            "price": 450,
+            "category": "Comida",
+            "description": "Bolsa de 5kg para perros adultos.",
+            "stock": 7,
+            "image": "http://localhost:3000/uploads/1776443044734-CHUNKY CORDERO ARROZ Y SALMON 1_5 KG.jfif"
+          }
+        },
+        {
+          "id": 1776440860523,
+          "name": "Croquetas Premium Pro para Gatos",
+          "price": 400,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1776440860523,
+            "name": "Croquetas Premium Pro para Gatos",
+            "price": 400,
+            "category": "Comida",
+            "description": "",
+            "stock": 9,
+            "image": "http://localhost:3000/uploads/1776440860482-Ricocat _ FotÃ³grafo de perros y gatos.jfif"
+          }
+        }
+      ],
+      "total": 850,
+      "date": "2026-04-17T17:12:28.836Z",
+      "status": "Enviado"
+    },
+    {
+      "id": 1777690071473,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "address": "Benito Juarez",
+      "items": [
+        {
+          "id": 1776450290386,
+          "name": "Comida para gatos en latada",
+          "price": 50,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1776450290386,
+            "name": "Comida para gatos en latada",
+            "price": 50,
+            "category": "Comida",
+            "description": "",
+            "stock": 99,
+            "image": "http://localhost:3000/uploads/1776450487710-descarga (3).jfif"
+          }
+        },
+        {
+          "id": 1776450271006,
+          "name": "Correa",
+          "price": 200,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1776450271006,
+            "name": "Correa",
+            "price": 200,
+            "category": "Accesorios",
+            "description": "",
+            "stock": 14,
+            "image": "http://localhost:3000/uploads/1776450460185-With A And Vibrant Colors, The Velvet Offers Gentle Protection In Various Shades, Embodying But Also A Distinct Attitude, Without Battery.jfif"
+          }
+        },
+        {
+          "id": 1776440860523,
+          "name": "Croquetas Premium Pro para Gatos",
+          "price": 400,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1776440860523,
+            "name": "Croquetas Premium Pro para Gatos",
+            "price": 400,
+            "category": "Comida",
+            "description": "",
+            "stock": 8,
+            "image": "http://localhost:3000/uploads/1776440860482-Ricocat _ FotÃ³grafo de perros y gatos.jfif"
+          }
+        },
+        {
+          "id": 1776450252908,
+          "name": "Collar",
+          "price": 150,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1776450252908,
+            "name": "Collar",
+            "price": 150,
+            "category": "Accesorios",
+            "description": "",
+            "stock": 19,
+            "image": "http://localhost:3000/uploads/1776450424018-The Poppy Polka Dot Collar from Coach.jfif"
+          }
+        },
+        {
+          "id": 1776448556171,
+          "name": "Hueso chillon",
+          "price": 100,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1776448556171,
+            "name": "Hueso chillon",
+            "price": 100,
+            "category": "Juguetes",
+            "description": "",
+            "stock": 9,
+            "image": "http://localhost:3000/uploads/1776450402532-descarga (2).jfif"
+          }
+        }
+      ],
+      "total": 900,
+      "date": "2026-05-02T02:47:51.474Z",
+      "status": "Enviado"
+    },
+    {
+      "id": 1777693418453,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "address": "asdfgh",
+      "items": [
+        {
+          "id": 1776440860523,
+          "name": "Croquetas Premium Pro para Gatos",
+          "price": 400,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1776440860523,
+            "name": "Croquetas Premium Pro para Gatos",
+            "price": 400,
+            "category": "Comida",
+            "description": "",
+            "stock": 7,
+            "image": "http://localhost:3000/uploads/1776440860482-Ricocat _ FotÃ³grafo de perros y gatos.jfif"
+          }
+        }
+      ],
+      "total": 400,
+      "date": "2026-05-02T03:43:38.453Z",
+      "status": "Enviado"
+    },
+    {
+      "id": 1777693516848,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "address": "1234",
+      "items": [
+        {
+          "id": 1776440860523,
+          "name": "Croquetas Premium Pro para Gatos",
+          "price": 400,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1776440860523,
+            "name": "Croquetas Premium Pro para Gatos",
+            "price": 400,
+            "category": "Comida",
+            "description": "",
+            "stock": 6,
+            "image": "http://localhost:3000/uploads/1776440860482-Ricocat _ FotÃ³grafo de perros y gatos.jfif"
+          }
+        }
+      ],
+      "total": 400,
+      "date": "2026-05-02T03:45:16.848Z",
+      "status": "Enviado"
+    },
+    {
+      "id": 1778012533987,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "address": "Benito Juarez",
+      "items": [
+        {
+          "id": 1,
+          "name": "Croquetas Premium Pro",
+          "price": 450,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1,
+            "name": "Croquetas Premium Pro",
+            "price": 450,
+            "category": "Comida",
+            "description": "Bolsa de 5kg para perros adultos.",
+            "stock": 6,
+            "image": "http://localhost:3000/uploads/1776443044734-CHUNKY CORDERO ARROZ Y SALMON 1_5 KG.jfif"
+          }
+        }
+      ],
+      "total": 450,
+      "date": "2026-05-05T20:22:13.987Z",
+      "status": "Enviado"
+    },
+    {
+      "id": 1778016550849,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "address": "🎁 Centro Umizumi - Donación para: Walter",
+      "items": [
+        {
+          "id": 1,
+          "name": "Croquetas Premium Pro",
+          "price": 450,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1,
+            "name": "Croquetas Premium Pro",
+            "price": 450,
+            "category": "Comida",
+            "description": "Bolsa de 5kg para perros adultos.",
+            "stock": 5,
+            "image": "http://localhost:3000/uploads/1776443044734-CHUNKY CORDERO ARROZ Y SALMON 1_5 KG.jfif"
+          }
+        }
+      ],
+      "total": 450,
+      "date": "2026-05-05T21:29:10.849Z",
+      "status": "Enviado"
+    },
+    {
+      "id": 1778366833741,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "address": "Benito Juares 123 Barrio Alto ",
+      "items": [
+        {
+          "id": 1,
+          "name": "Croquetas Premium Pro",
+          "price": 450,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1,
+            "name": "Croquetas Premium Pro",
+            "price": 450,
+            "category": "Comida",
+            "description": "Bolsa de 5kg para perros adultos.",
+            "stock": 4,
+            "image": "http://localhost:3000/uploads/1776443044734-CHUNKY CORDERO ARROZ Y SALMON 1_5 KG.jfif"
+          }
+        },
+        {
+          "id": 1778357975994,
+          "name": "¡Ahí no! Repelente natural",
+          "price": 800,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1778357975994,
+            "name": "¡Ahí no! Repelente natural",
+            "price": 800,
+            "category": "Otros",
+            "description": "",
+            "stock": 14,
+            "image": "http://localhost:3000/uploads/1778357975958-repelente.PNG"
+          }
+        }
+      ],
+      "total": 1250,
+      "date": "2026-05-09T22:47:13.741Z",
+      "status": "Enviado"
+    },
+    {
+      "id": 1778368431538,
+      "userId": 1775947889478,
+      "userName": "Javier",
+      "address": "🎁 Centro Umizumi - Donación para: Tobias",
+      "items": [
+        {
+          "id": 1,
+          "name": "Croquetas Premium Pro",
+          "price": 450,
+          "quantity": 1,
+          "originalProduct": {
+            "id": 1,
+            "name": "Croquetas Premium Pro",
+            "price": 450,
+            "category": "Comida",
+            "description": "Bolsa de 5kg para perros adultos.",
+            "stock": 3,
+            "image": "http://localhost:3000/uploads/1776443044734-CHUNKY CORDERO ARROZ Y SALMON 1_5 KG.jfif"
+          }
+        }
+      ],
+      "total": 450,
+      "date": "2026-05-09T23:13:51.538Z",
+      "status": "Enviado"
+    }
+  ],
+  "adoptions": [
+    {
+      "id": 1778013787592,
+      "petId": 1,
+      "petName": "Frida",
+      "adopterName": "Miguel Juarez",
+      "phone": "1234567890",
+      "address": "Barrio Alto",
+      "housingType": "Casa propia",
+      "hasOtherPets": "Sí, perros",
+      "notes": "Tiene otro perro, ya se conocieron y los dos respondieron de buena manera con conexión, trabaja desde casa a ratos por lo qué no se quedaran sola ",
+      "date": "2026-05-05T20:43:07.592Z"
+    },
+    {
+      "id": 1778354210457,
+      "petId": 4,
+      "petName": "Pancho",
+      "adopterName": "Juan Carlos Bodoque",
+      "phone": "4491234657",
+      "address": "Anguiano 416 Colonia Barrio Alto",
+      "housingType": "Casa propia",
+      "hasOtherPets": "Sí, perros",
+      "notes": "Sueldo estable, la casa tiene jardín espacioso y tiene otro perro, ese otro perro tiene su rutina establecida por lo que muestran compromiso con el perro a adoptar",
+      "date": "2026-05-09T19:16:50.457Z"
+    }
+  ]
+}
